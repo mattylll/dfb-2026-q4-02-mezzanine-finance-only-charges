@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mattylll.github.io/dfb-2026-q4-02-mezzanine-finance-only-charges/sitemap.xml
